@@ -1,6 +1,18 @@
-# CRM Backend API
+# HiveCRM
 
-A comprehensive Customer Relationship Management (CRM) backend built with NestJS, GraphQL, Prisma, and PostgreSQL. Features enterprise-grade RBAC (Role-Based Access Control), authentication, and industry best practices.
+## Description
+HiveCRM is a CRM backend API for managing leads, contacts, deals, projects, invoices, and team operations with role-based access control.
+
+## Live project link
+https://your-live-link-here
+
+## Technologies used
+- NestJS
+- GraphQL
+- Prisma
+- PostgreSQL
+- TypeScript
+- JWT Authentication
 
 ## 🚀 Features
 
